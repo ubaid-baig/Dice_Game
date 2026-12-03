@@ -1,60 +1,22 @@
-# 🎲 Dice Roller App
+# Dice Game
 
-A simple and interactive Dice Roller application built using **Flutter and Dart**. This app allows users to roll two dice randomly, track their scores, and manage their remaining turns.
+A dice game app made with Flutter. Roll two dice and score points in 30 turns.
 
-## 📱 Features
+## How It Works
 
-- 🎲 Roll two dice with random results.
-- 🏆 Score tracking system.
-- 🔢 Displays remaining turns.
-- 🔄 Reset button to restart the game.
-- 🎨 Simple and clean user interface.
-- ⚡ Fast and smooth performance.
+- Press **Roll** to roll both dice.
+- Rolling a double 1 or a double 6 adds 10 points to your score.
+- You get 30 turns per game.
+- Press **Reset** to start a new game.
 
-## 🛠️ Technologies Used
+## Built With
 
 - Flutter
 - Dart
-- Material Design
 
-## 📸 Screenshot
+## Run the Project
 
-![Dice Roller App](roller.jpg)
-
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/hafizsyedmudassirqadri/DiceRoller.git
-```
-
-**2. Navigate to the project folder**
-
-```bash
-cd diceroller
-```
-
-**3. Install dependencies**
-
-```bash
-flutter pub get
-```
-
-**4. Run the application**
-
-```bash
-flutter run
-```
-
-## 🎯 Learning Objectives
-
-This project helped me practice:
-
-- Flutter UI development.
-- StatefulWidget and setState().
-- Random number generation.
-- Managing application state.
-- Handling button interactions.
+    git clone https://github.com/ubaid-baig/Dice_Game.git
+    cd Dice_Game
+    flutter pub get
+    flutter run
