@@ -58,9 +58,3 @@ This project helped me practice:
 - Random number generation.
 - Managing application state.
 - Handling button interactions.
-
-## 👨‍💻 Author Hafiz Syed Mudassir Hassan
-
-Created with ❤️ using Flutter and Dart.
-
-**If you like this project, don't forget to give it a ⭐!**
